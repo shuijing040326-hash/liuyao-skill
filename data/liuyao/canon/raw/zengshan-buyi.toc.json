@@ -1,0 +1,818 @@
+[
+ {
+  "id": "1lfn5zr93jw27",
+  "title": "序",
+  "paras": 9,
+  "chars": 1245
+ },
+ {
+  "id": "1lfn5zr93klcf",
+  "title": "增则卜易总目",
+  "paras": 150,
+  "chars": 1228
+ },
+ {
+  "id": "1laba3s8ovar2",
+  "title": "增删卜易卷之一",
+  "paras": 69,
+  "chars": 11530
+ },
+ {
+  "id": "1lzxsn553i1pu",
+  "title": "六亲歌第五",
+  "paras": 1,
+  "chars": 218
+ },
+ {
+  "id": "1lzxsn553iecy",
+  "title": "世应章第六",
+  "paras": 1,
+  "chars": 96
+ },
+ {
+  "id": "1lzxsn553ir02",
+  "title": "动变章第七",
+  "paras": 1,
+  "chars": 127
+ },
+ {
+  "id": "1lzxsn553j3n6",
+  "title": "用神章第八",
+  "paras": 7,
+  "chars": 564
+ },
+ {
+  "id": "1lzxsn553jgaa",
+  "title": "用神元神忌神仇神章第九",
+  "paras": 2,
+  "chars": 490
+ },
+ {
+  "id": "1lzxsn553jsxe",
+  "title": "元神忌神衰旺章第十",
+  "paras": 5,
+  "chars": 1282
+ },
+ {
+  "id": "1lzxsn553k5ki",
+  "title": "五行相生章第十一",
+  "paras": 1,
+  "chars": 359
+ },
+ {
+  "id": "1lzxsn553ki7m",
+  "title": "五行相克章第十二",
+  "paras": 2,
+  "chars": 595
+ },
+ {
+  "id": "1lzxsn553kuuq",
+  "title": "克处逢生章第十三",
+  "paras": 2,
+  "chars": 174
+ },
+ {
+  "id": "1lzxsn553l7hu",
+  "title": "动静生克章第十四",
+  "paras": 2,
+  "chars": 321
+ },
+ {
+  "id": "1lzxsn553lk4y",
+  "title": "动变生克冲合章第十五",
+  "paras": 2,
+  "chars": 287
+ },
+ {
+  "id": "1lzxsn553lws2",
+  "title": "四时旺相章第又十五",
+  "paras": 21,
+  "chars": 3615
+ },
+ {
+  "id": "1laba3uso1vza",
+  "title": "增删卜易卷之二",
+  "paras": 18,
+  "chars": 686
+ },
+ {
+  "id": "1lzxsnhrjeo0q",
+  "title": "六合章第十九",
+  "paras": 30,
+  "chars": 3133
+ },
+ {
+  "id": "1lzxsnhrjf0nu",
+  "title": "六冲章第二十",
+  "paras": 20,
+  "chars": 1554
+ },
+ {
+  "id": "1lzxsnhvbso4a",
+  "title": "三刑章第二十一",
+  "paras": 4,
+  "chars": 222
+ },
+ {
+  "id": "1lzxsnhvbt0re",
+  "title": "暗动章第二十二",
+  "paras": 5,
+  "chars": 264
+ },
+ {
+  "id": "1lzxsnhvbtdei",
+  "title": "动散章弟二十三",
+  "paras": 4,
+  "chars": 304
+ },
+ {
+  "id": "1lzxsnhvbtq1m",
+  "title": "卦变生克墓绝章第二十四",
+  "paras": 15,
+  "chars": 989
+ },
+ {
+  "id": "1lzxsnhvbu2oq",
+  "title": "反伏章第二十五",
+  "paras": 33,
+  "chars": 1373
+ },
+ {
+  "id": "1laba3x9svcby",
+  "title": "卷三",
+  "paras": 9,
+  "chars": 1792
+ },
+ {
+  "id": "1lzxsny7d8qa1",
+  "title": "生旺墓绝章第又二十六",
+  "paras": 6,
+  "chars": 1322
+ },
+ {
+  "id": "1lzxsny7d92x5",
+  "title": "各门类应期璁注章第又二十六",
+  "paras": 3,
+  "chars": 766
+ },
+ {
+  "id": "1lzxsny7d9fk9",
+  "title": "归魂游魂章第又二十六",
+  "paras": 9,
+  "chars": 1839
+ },
+ {
+  "id": "1lzxsny7d9s7d",
+  "title": "飞伏神章第二十八",
+  "paras": 11,
+  "chars": 2720
+ },
+ {
+  "id": "1lzxsny7da4uh",
+  "title": "进神退神章第二十九",
+  "paras": 18,
+  "chars": 2947
+ },
+ {
+  "id": "1lzxsny7dahhl",
+  "title": "随鬼入墓章第三十",
+  "paras": 9,
+  "chars": 1806
+ },
+ {
+  "id": "1lzxsny7dau4p",
+  "title": "独发章第三十一",
+  "paras": 5,
+  "chars": 1086
+ },
+ {
+  "id": "1lzxsny7db6rt",
+  "title": "两现章第三十二",
+  "paras": 2,
+  "chars": 607
+ },
+ {
+  "id": "1lzxsny7dbjex",
+  "title": "星煞章第三十三",
+  "paras": 6,
+  "chars": 523
+ },
+ {
+  "id": "1laba40qqjnka",
+  "title": "增删卜易卷四",
+  "paras": 122,
+  "chars": 17832
+ },
+ {
+  "id": "1laba43ti5hye",
+  "title": "增删下易卷五",
+  "paras": 139,
+  "chars": 7684
+ },
+ {
+  "id": "1lzxsok9gkly3",
+  "title": "增则卜易卷六",
+  "paras": 4,
+  "chars": 42
+ },
+ {
+  "id": "1lzxsok9gkyl7",
+  "title": "身命章弟三十六",
+  "paras": 2,
+  "chars": 293
+ },
+ {
+  "id": "1lzxsok9glb8b",
+  "title": "终身财福章第三十七",
+  "paras": 40,
+  "chars": 3230
+ },
+ {
+  "id": "1laba46qlsgm3",
+  "title": "卷六",
+  "paras": 21,
+  "chars": 4299
+ },
+ {
+  "id": "1lzxsomhaouu3",
+  "title": "寿元章第三十九",
+  "paras": 12,
+  "chars": 1847
+ },
+ {
+  "id": "1lzxsomhap7h7",
+  "title": "趋避章弟四十",
+  "paras": 15,
+  "chars": 2981
+ },
+ {
+  "id": "1lzxsomhapk4b",
+  "title": "父毋寿元章四十一",
+  "paras": 5,
+  "chars": 965
+ },
+ {
+  "id": "1lzxsomhapwrf",
+  "title": "兄弟章弟四十二",
+  "paras": 4,
+  "chars": 783
+ },
+ {
+  "id": "1lzxsomhaq9ej",
+  "title": "夫妇章弟四十三",
+  "paras": 7,
+  "chars": 1222
+ },
+ {
+  "id": "1lzxsomhaqm1n",
+  "title": "子嗣章第四十四",
+  "paras": 13,
+  "chars": 2839
+ },
+ {
+  "id": "1laba495sv2ur",
+  "title": "增删卜易卷七",
+  "paras": 6,
+  "chars": 401
+ },
+ {
+  "id": "1lzxsookwaz2h",
+  "title": "治经章弟四十二",
+  "paras": 7,
+  "chars": 391
+ },
+ {
+  "id": "1lzxsookwbbpl",
+  "title": "延师章第四十七",
+  "paras": 10,
+  "chars": 712
+ },
+ {
+  "id": "1lzxsookwbocp",
+  "title": "求名章第四十八",
+  "paras": 1,
+  "chars": 94
+ },
+ {
+  "id": "1lzxsookwc0zt",
+  "title": "童试章第四十九",
+  "paras": 13,
+  "chars": 573
+ },
+ {
+  "id": "1lzxsookwcdmx",
+  "title": "吕岁考科考章第五十",
+  "paras": 7,
+  "chars": 749
+ },
+ {
+  "id": "1lzxsookwcqa1",
+  "title": "增廪章第五十一",
+  "paras": 1,
+  "chars": 199
+ },
+ {
+  "id": "1lzxsookwd2x5",
+  "title": "考遗才章第五十二",
+  "paras": 1,
+  "chars": 84
+ },
+ {
+  "id": "1lzxsookwdfk9",
+  "title": "发案挂榜章第五十三",
+  "paras": 1,
+  "chars": 110
+ },
+ {
+  "id": "1lzxsookwds7d",
+  "title": "廷试章第五十四",
+  "paras": 1,
+  "chars": 100
+ },
+ {
+  "id": "1lzxsookwe4uh",
+  "title": "乡试、会试章第五十五",
+  "paras": 24,
+  "chars": 2218
+ },
+ {
+  "id": "1lzxsookwehhl",
+  "title": "升迁候补章第又五十五",
+  "paras": 18,
+  "chars": 1255
+ },
+ {
+  "id": "1lzxsookweu4p",
+  "title": "升迁何方章第五十六",
+  "paras": 8,
+  "chars": 575
+ },
+ {
+  "id": "1lzxsookwf6rt",
+  "title": "在任吉凶章第五十七",
+  "paras": 14,
+  "chars": 1301
+ },
+ {
+  "id": "1lzxsookwfjex",
+  "title": "援例章第五十八",
+  "paras": 9,
+  "chars": 558
+ },
+ {
+  "id": "1lzxsookwfw21",
+  "title": "武试章第五十九",
+  "paras": 2,
+  "chars": 188
+ },
+ {
+  "id": "1lzxsookwg8p5",
+  "title": "入武从军章第六十",
+  "paras": 1,
+  "chars": 283
+ },
+ {
+  "id": "1lzxsookwglc9",
+  "title": "署印谋差章第六十一",
+  "paras": 1,
+  "chars": 96
+ },
+ {
+  "id": "1laba4acxp6vu",
+  "title": "增删卜易卷八",
+  "paras": 51,
+  "chars": 2480
+ },
+ {
+  "id": "1lzxsot3fruvd",
+  "title": "养亲告病辞官章第六十三",
+  "paras": 4,
+  "chars": 193
+ },
+ {
+  "id": "1lzxsot3fs7ih",
+  "title": "修陵修河一切营造公务防患章弟六十四",
+  "paras": 9,
+  "chars": 333
+ },
+ {
+  "id": "1lzxsot3fsk5l",
+  "title": "僧官道纪医官杂职阴阳等官章弟六十五",
+  "paras": 6,
+  "chars": 296
+ },
+ {
+  "id": "1lzxsot3fswsp",
+  "title": "功名到何品级章第六十六",
+  "paras": 4,
+  "chars": 439
+ },
+ {
+  "id": "1lzxsot3ft9ft",
+  "title": "子占父功名章第六十七",
+  "paras": 5,
+  "chars": 555
+ },
+ {
+  "id": "1laba4brkmdyr",
+  "title": "增删卜易卷九",
+  "paras": 27,
+  "chars": 1993
+ },
+ {
+  "id": "1lzxsoufshs0q",
+  "title": "谒贵求财章弟六十九",
+  "paras": 7,
+  "chars": 851
+ },
+ {
+  "id": "1lzxsoufsi4nu",
+  "title": "为贵人奔走劾力求财章第七十",
+  "paras": 1,
+  "chars": 138
+ },
+ {
+  "id": "1lzxsoufsihay",
+  "title": "𫔭行𫔭店及各色铺面章第七十一",
+  "paras": 3,
+  "chars": 701
+ },
+ {
+  "id": "1lzxsoufsity2",
+  "title": "投行损益章第七十二",
+  "paras": 1,
+  "chars": 193
+ },
+ {
+  "id": "1lzxsoufsj6l6",
+  "title": "囤货卖买章弟七十三",
+  "paras": 10,
+  "chars": 1333
+ },
+ {
+  "id": "1lzxsoufsjj8a",
+  "title": "卖货宜守宜动章第七十四",
+  "paras": 2,
+  "chars": 381
+ },
+ {
+  "id": "1lzxsoufsjvve",
+  "title": "往何方卖买章第七十五",
+  "paras": 1,
+  "chars": 165
+ },
+ {
+  "id": "1lzxsoufsk8ii",
+  "title": "买何货为吉章第七十六",
+  "paras": 1,
+  "chars": 301
+ },
+ {
+  "id": "1lzxsoufskl5m",
+  "title": "借货章第七十七",
+  "paras": 2,
+  "chars": 182
+ },
+ {
+  "id": "1lzxsoufskxsq",
+  "title": "放债索债章第七十八",
+  "paras": 1,
+  "chars": 88
+ },
+ {
+  "id": "1lzxsoufslafu",
+  "title": "买卖六畜章第七十九",
+  "paras": 1,
+  "chars": 274
+ },
+ {
+  "id": "1lzxsoufsln2y",
+  "title": "博戏章第八十",
+  "paras": 5,
+  "chars": 253
+ },
+ {
+  "id": "1lzxsoufslzq2",
+  "title": "请会摇会章第八十一",
+  "paras": 1,
+  "chars": 164
+ },
+ {
+  "id": "1lzxsoufsmcd6",
+  "title": "行险求财章第八十二",
+  "paras": 1,
+  "chars": 31
+ },
+ {
+  "id": "1laba4dqh16h6",
+  "title": "增删卜易卷十",
+  "paras": 27,
+  "chars": 2914
+ },
+ {
+  "id": "1lzxsp71cvfhi",
+  "title": "此婚子嗣有无章第八十三",
+  "paras": 3,
+  "chars": 301
+ },
+ {
+  "id": "1lzxsp71cvs4m",
+  "title": "此婚有宜于父母否章第八十四",
+  "paras": 1,
+  "chars": 111
+ },
+ {
+  "id": "1lzxsp71cw4rq",
+  "title": "纳宠章第八十五",
+  "paras": 1,
+  "chars": 138
+ },
+ {
+  "id": "1lzxsp71cwheu",
+  "title": "取离妇跳娼妇章第八十六",
+  "paras": 4,
+  "chars": 562
+ },
+ {
+  "id": "1lzxsp71cwu1y",
+  "title": "胎孕章第八十七",
+  "paras": 6,
+  "chars": 926
+ },
+ {
+  "id": "1lzxsp71cx6p2",
+  "title": "问产妇安否章第八十八",
+  "paras": 4,
+  "chars": 353
+ },
+ {
+  "id": "1lzxsp71cxjc6",
+  "title": "产期章第八十九",
+  "paras": 1,
+  "chars": 109
+ },
+ {
+  "id": "1lzxsp71cxvza",
+  "title": "婴童否泰章第九十",
+  "paras": 1,
+  "chars": 17
+ },
+ {
+  "id": "1lzxsp71cy8me",
+  "title": "出行章第九十一",
+  "paras": 3,
+  "chars": 753
+ },
+ {
+  "id": "1lzxsp71cyl9i",
+  "title": "舟行章第九十二",
+  "paras": 3,
+  "chars": 276
+ },
+ {
+  "id": "1lzxsp71czajq",
+  "title": "行人章第九十四",
+  "paras": 32,
+  "chars": 2414
+ },
+ {
+  "id": "1laba4fl56z2y",
+  "title": "增刚卜易卷十一",
+  "paras": 2,
+  "chars": 159
+ },
+ {
+  "id": "1lzxsphf1ebre",
+  "title": "斗殴争竞章第九十六",
+  "paras": 1,
+  "chars": 162
+ },
+ {
+  "id": "1lzxsphf1eoei",
+  "title": "兴词举讼章第九十七",
+  "paras": 1,
+  "chars": 73
+ },
+ {
+  "id": "1lzxsphf1f11m",
+  "title": "巳定重罪章第九十八",
+  "paras": 1,
+  "chars": 75
+ },
+ {
+  "id": "1lzxsphf1fdoq",
+  "title": "疾病章第九十九",
+  "paras": 2,
+  "chars": 259
+ },
+ {
+  "id": "1lzxsphf1g2yy",
+  "title": "卦变绝克新病亦主危亡",
+  "paras": 5,
+  "chars": 761
+ },
+ {
+  "id": "1lzxsphf1gfm2",
+  "title": "世持鬼爻病虽轻而难疗",
+  "paras": 3,
+  "chars": 516
+ },
+ {
+  "id": "1lzxsphf1gs96",
+  "title": "鬼化长生忌化进须虑添灾",
+  "paras": 12,
+  "chars": 1130
+ },
+ {
+  "id": "1lzxsphf1h4wa",
+  "title": "又得大过之困",
+  "paras": 13,
+  "chars": 936
+ },
+ {
+  "id": "1lzxsphf1hhje",
+  "title": "痘疹章第一百",
+  "paras": 2,
+  "chars": 315
+ },
+ {
+  "id": "1lzxsphf1hu6i",
+  "title": "病源章第一百一",
+  "paras": 2,
+  "chars": 403
+ },
+ {
+  "id": "1lzxsphf1i6tm",
+  "title": "鬼神章第一百二",
+  "paras": 3,
+  "chars": 778
+ },
+ {
+  "id": "1lzxsphf1ijgq",
+  "title": "延医章第一百三",
+  "paras": 6,
+  "chars": 1141
+ },
+ {
+  "id": "1lzxsphf1iw3u",
+  "title": "医卜往治章第一百四",
+  "paras": 22,
+  "chars": 3150
+ },
+ {
+  "id": "1laba4hurr0uy",
+  "title": "增册卜易卷十二",
+  "paras": 7,
+  "chars": 532
+ },
+ {
+  "id": "1lzxspjz0nq5i",
+  "title": "○盖造买宅赁宅章第一百六",
+  "paras": 2,
+  "chars": 503
+ },
+ {
+  "id": "1lzxspjz0o2sm",
+  "title": "创造宫室章第一百七",
+  "paras": 1,
+  "chars": 66
+ },
+ {
+  "id": "1lzxspjz0offq",
+  "title": "修方动土章第一百八",
+  "paras": 2,
+  "chars": 134
+ },
+ {
+  "id": "1lzxspjz0os2u",
+  "title": "○迁居过火章第一百九",
+  "paras": 1,
+  "chars": 156
+ },
+ {
+  "id": "1lzxspjz0p4py",
+  "title": "○归宅入火章第一百十",
+  "paras": 1,
+  "chars": 86
+ },
+ {
+  "id": "1lzxspjz0phd2",
+  "title": "○入宅六亲吉凶章第一百十一",
+  "paras": 5,
+  "chars": 757
+ },
+ {
+  "id": "1lzxspjz0pu06",
+  "title": "马房猪圈章第一百十二",
+  "paras": 3,
+  "chars": 266
+ },
+ {
+  "id": "1lzxspjz0q6na",
+  "title": "旧宅章第一百十三",
+  "paras": 8,
+  "chars": 2154
+ },
+ {
+  "id": "1lzxspjz0qjae",
+  "title": "同居章第一百十四",
+  "paras": 2,
+  "chars": 114
+ },
+ {
+  "id": "1lzxspjz0qvxi",
+  "title": "盖造官衙章第一百十五",
+  "paras": 1,
+  "chars": 60
+ },
+ {
+  "id": "1lzxspjz0r8km",
+  "title": "占衙宇章第一百十六",
+  "paras": 2,
+  "chars": 261
+ },
+ {
+  "id": "1lzxspjz0rl7q",
+  "title": "盖造寺院章第一百十七",
+  "paras": 3,
+  "chars": 513
+ },
+ {
+  "id": "1lzxspjz0rxuu",
+  "title": "茔葬章第一百十八",
+  "paras": 1,
+  "chars": 82
+ },
+ {
+  "id": "1lzxspjz0sahy",
+  "title": "寻地章第一百十九",
+  "paras": 12,
+  "chars": 1775
+ },
+ {
+  "id": "1lzxspjz0sn52",
+  "title": "占地形势章第一百二十",
+  "paras": 4,
+  "chars": 1109
+ },
+ {
+  "id": "1lzxspjz0szs6",
+  "title": "卜得地于何时章第一百二十一",
+  "paras": 2,
+  "chars": 348
+ },
+ {
+  "id": "1lzxspjz0tcfa",
+  "title": "得地于何方章第一百二十二",
+  "paras": 1,
+  "chars": 155
+ },
+ {
+  "id": "1lzxspjz0tp2e",
+  "title": "占地师章第一百二十三",
+  "paras": 1,
+  "chars": 145
+ },
+ {
+  "id": "1lzxspjz0u1pi",
+  "title": "点穴章第一百二十四",
+  "paras": 2,
+  "chars": 358
+ },
+ {
+  "id": "1lzxspjz0uecm",
+  "title": "谋地偷乘章第一百二十五",
+  "paras": 1,
+  "chars": 143
+ },
+ {
+  "id": "1lzxspjz0uqzq",
+  "title": "祖茔旧冢章第一百二十六",
+  "paras": 4,
+  "chars": 738
+ },
+ {
+  "id": "1lzxspjz0v3mu",
+  "title": "因何事而所伤章第一百二十七",
+  "paras": 3,
+  "chars": 848
+ },
+ {
+  "id": "1lzxspjz0vg9y",
+  "title": "修补秘法章第一百二十八",
+  "paras": 2,
+  "chars": 250
+ },
+ {
+  "id": "1lzxspjz0vsx2",
+  "title": "再占修补吉凶章第一百二十九",
+  "paras": 2,
+  "chars": 251
+ },
+ {
+  "id": "1lzxspjz0w5k6",
+  "title": "新亡附葬祖茔章第一百三十六",
+  "paras": 3,
+  "chars": 505
+ }
+]
